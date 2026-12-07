@@ -1,0 +1,23 @@
+{
+  "name": "phloem-agent-skills",
+  "owner": {
+    "name": "Phloem",
+    "url": "https://phloem.ai"
+  },
+  "metadata": {
+    "description": "Official Phloem agent skill and MCP server for Claude Code",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "phloem",
+      "description": "Use for any task involving Phloem, the data platform for hardware test and engineering teams: installing phloemd or Phloem Computer, setting up connectors for instruments, PLCs, DAQs, recordings, engineering tools and cloud sources, test runs and recorded data, the phloem CLI and the Phloem MCP server.",
+      "version": "0.1.0",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/phloem"],
+      "category": "development",
+      "tags": ["phloem", "hardware", "testing", "test-data", "mcp"]
+    }
+  ]
+}

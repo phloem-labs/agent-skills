@@ -3,7 +3,7 @@ name: phloem
 description: "Use for ANY task involving Phloem, the data platform for hardware test and engineering teams. Triggers: installing Phloem on a server, rig, lab computer or desktop (phloemd, Phloem Computer, enrolling a device); setting up or using a connector for an instrument (power supply, multimeter, scope, load, chamber), PLC or fieldbus (Modbus, OPC UA, EtherCAT, S7), DAQ (NI-DAQmx, LabJack), recording (TDMS, MCAP, ROS 2, CAN), engineering tool (MATLAB, Simulink, LabVIEW, Python, Ansys, SolidWorks, Onshape) or cloud source (S3, Postgres, Snowflake, GitHub, Jira); Phloem test runs, recorded data, devices, fleets, profiles, run fields, Trellis, Hamming, Trace; the phloem CLI; the Phloem MCP server (runs_list, reservoir_query, devices_list, search, call); connecting an AI tool to Phloem; and errors from any of these."
 metadata:
   author: phloem
-  version: "0.3.0"
+  version: "0.1.0"
 ---
 
 # Phloem

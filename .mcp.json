@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "phloem": {
+      "type": "http",
+      "url": "https://mcp.phloem.ai/mcp"
+    }
+  }
+}

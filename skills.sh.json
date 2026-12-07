@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Core",
+      "description": "Start here: the core skill for everything Phloem, from installing it to connectors and the Phloem MCP.",
+      "skills": ["phloem"]
+    }
+  ]
+}
