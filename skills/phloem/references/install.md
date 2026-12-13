@@ -1,8 +1,8 @@
-# Install Phloem on a machine
+# Install Phloem on a device
 
-Phloem records test hardware and engineering tools on the machine they run on,
+Phloem records test hardware and engineering tools on the computer they run on,
 and syncs the data to the user's workspace in the cloud. Two things can run on
-a machine:
+a device:
 
 - **phloemd, headless**: a background service for a server or rig with no one
   signed in. Linux today.
@@ -13,10 +13,10 @@ a machine:
 
 Use this rule unless the user asks for the other one:
 
-| The machine is | Install |
+| The device is | Install |
 |---|---|
-| Linux with no display, or reached over SSH with nobody signed in | headless phloemd: follow [references/server.md](install-server.md) |
-| A Mac, a signed-in Windows desktop, or a Linux desktop someone uses | Phloem Computer: follow [references/desktop.md](install-desktop.md) |
+| Linux with no display, or reached over SSH with nobody signed in | headless phloemd: follow the `phloem-install-server` skill |
+| A Mac, a signed-in Windows desktop, or a Linux desktop someone uses | Phloem Computer: follow [install-desktop.md](install-desktop.md) |
 | Windows Server, Windows Server Core or a headless Mac | Headless phloemd isn't released for these yet. Tell the user, and offer Phloem Computer on a signed-in desktop instead |
 
 Check before you pick:
@@ -48,7 +48,7 @@ Check it: `phloem --version`.
 
 ## 3. Install and join
 
-Follow the reference file you picked in step 1. Both end with the machine
+Follow the skill or file you picked in step 1. Both end with the device
 listed under **Active** on the **Devices** page of the user's Phloem account.
 
 ## 4. Connect your AI tool
@@ -63,12 +63,12 @@ phloem mcp setup claude-code      # or: cursor, codex
 
 ## Rules
 
-- A human approves every new machine. Never approve an enrolment, open the
+- A human approves every new device. Never approve an enrolment, open the
   approval link as the user, or type their password. Hand them the link the
   CLI prints and wait.
 - Enrol tokens go in a file (`--enrol-token-file`) or the `PHLOEM_ENROL_TOKEN`
   variable, never as a command-line argument and never into chat.
-- Installing a system service and running `sudo` change the machine. Tell the
+- Installing a system service and running `sudo` change the device. Tell the
   user what you are about to run and get their yes first.
 - The plan's device limit applies. If approval is refused
   at the limit, tell the user; they revoke one on the **Devices** page.

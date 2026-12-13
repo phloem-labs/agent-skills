@@ -5,7 +5,40 @@
     {
       "title": "Core",
       "description": "Start here: the core skill for everything Phloem, from installing it to connectors and the Phloem MCP.",
-      "skills": ["phloem"]
+      "skills": [
+        "phloem"
+      ]
+    },
+    {
+      "title": "Set up",
+      "description": "Put Phloem on a server, and connect an AI tool to the Phloem MCP.",
+      "skills": [
+        "phloem-install-server",
+        "phloem-connect-claude"
+      ]
+    },
+    {
+      "title": "Analyse",
+      "description": "Read runs and recorded data, and build charts, dashboards and notebooks over them.",
+      "skills": [
+        "phloem-workspace-data",
+        "phloem-charts-and-dashboards",
+        "phloem-notebook"
+      ]
+    },
+    {
+      "title": "Run tests",
+      "description": "Design the screen a test is run from.",
+      "skills": [
+        "phloem-trellis-dashboard"
+      ]
+    },
+    {
+      "title": "Engineering tools",
+      "description": "Work in an engineering tool through its Phloem connector.",
+      "skills": [
+        "phloem-solidworks-model"
+      ]
     }
   ]
 }

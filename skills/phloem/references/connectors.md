@@ -19,27 +19,27 @@ Each page says where the connector runs:
 
 | Runs | Means |
 |---|---|
-| **On your machine** | Installed on the computer wired to the hardware or running the tool. It keeps working offline. That machine needs Phloem first: see [install.md](install.md). |
+| **On your device** | Installed on the computer wired to the hardware or running the tool. It keeps working offline. That computer needs Phloem first: see [install.md](install.md). |
 | **In the Phloem cloud** | Nothing to install. Added once in the console, then the whole workspace can use it. |
 
 ## 2. Set it up
 
-**On your machine, with Phloem Computer:** the user installs the connector
+**On your device, with Phloem Computer:** the user installs the connector
 from the **Connectors** screen, then adds an input with **Add input**, fills
 in the fields from the docs page and presses **Test connection**.
 
-**On your machine, headless phloemd** (run on that machine):
+**On your device, headless phloemd** (run on that device):
 
 ```bash
 phloem extension list                          # connectors installed here
 phloem extension install <type>                # e.g. modbus, matlab
-phloem source set <name> --driver <type> --params '<json>'
-phloem source verify <name>                    # opens it, says what it found
+phloem input set <name> --driver <type> --params '<json>'
+phloem input verify <name>                    # opens it, says what it found
 ```
 
 Take the parameter names from the docs page's connection fields. To set many
 inputs at once, write a configuration document and `phloem apply` it. Check
-the flags with `phloem source --help` first.
+the flags with `phloem input --help` first.
 
 **In the cloud:** the user adds it in the console (**Connectors**, **Add
 connector**), or from the CLI with the settings in a file so secrets never
@@ -64,13 +64,13 @@ tools:
 1. `search`, with what you want (`{"query": "mass properties"}`) and the
    connector's `type` if you know it (`{"type": "matlab"}`). Each hit gives
    the operation's id, its parameters, whether it reads or changes something,
-   and the connections (machines or accounts) that offer it.
+   and the connections (devices or accounts) that offer it.
 2. `call`, with the id and parameters exactly as `search` returned them. If
    several connections offer it, pass `connection`; the tool refuses with the
    list if you don't. `call` asks the user before it runs.
 
 If `search` finds nothing for a connector, it isn't set up in this workspace,
-or its machine is offline: `devices_list` shows which.
+or its device is offline: `devices_list` shows which.
 
 Without the MCP, a cloud connector's operation also runs from the CLI:
 `phloem connector run <connector> <operation> --input '<json>'`.
@@ -87,8 +87,6 @@ Without the MCP, a cloud connector's operation also runs from the CLI:
   saving as a new file while they're exploring.
 - **Some calls start fresh.** Tools like MATLAB run each call in a new
   session. Put everything a result needs into one call.
-- **Check the page's caveats.** If it has a "Not yet checked on real
-  hardware" section that covers the user's device, tell them.
 - **Cloud changes can be switched off.** An admin sets each change to
   Allowed, Needs approval or Off on the connector's page. If a change is
   refused, tell the user who can turn it on.

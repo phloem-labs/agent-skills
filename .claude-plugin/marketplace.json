@@ -5,19 +5,34 @@
     "url": "https://phloem.ai"
   },
   "metadata": {
-    "description": "Official Phloem agent skill and MCP server for Claude Code",
-    "version": "0.1.0"
+    "description": "Official Phloem agent skills and MCP server for Claude Code",
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "phloem",
-      "description": "Use for any task involving Phloem, the data platform for hardware test and engineering teams: installing phloemd or Phloem Computer, setting up connectors for instruments, PLCs, DAQs, recordings, engineering tools and cloud sources, test runs and recorded data, the phloem CLI and the Phloem MCP server.",
-      "version": "0.1.0",
+      "description": "Use for ANY task involving Phloem, the data platform for hardware test and engineering teams. Triggers: installing Phloem on a server, rig, lab computer or desktop (phloemd, Phloem Computer, enrolling a device); setting up or using a connector for an instrument (power supply, multimeter, scope, load, chamber), PLC or fieldbus (Modbus, OPC UA, EtherCAT, S7), DAQ (NI-DAQmx, LabJack), recording (TDMS, MCAP, ROS 2, CAN), engineering tool (MATLAB, Simulink, LabVIEW, Python, Ansys, SolidWorks, Onshape) or cloud source (S3, Postgres, Snowflake, GitHub, Jira); Phloem test runs, recorded data, devices, fleets, profiles, run fields, Trellis, Hamming, Trace; the phloem CLI; the Phloem MCP server (runs_list, reservoir_query, devices_list, search, call); connecting an AI tool to Phloem; and errors from any of these.",
+      "version": "0.2.0",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/phloem"],
+      "skills": [
+        "./skills/phloem",
+        "./skills/phloem-install-server",
+        "./skills/phloem-connect-claude",
+        "./skills/phloem-workspace-data",
+        "./skills/phloem-charts-and-dashboards",
+        "./skills/phloem-notebook",
+        "./skills/phloem-trellis-dashboard",
+        "./skills/phloem-solidworks-model"
+      ],
       "category": "development",
-      "tags": ["phloem", "hardware", "testing", "test-data", "mcp"]
+      "tags": [
+        "phloem",
+        "hardware",
+        "testing",
+        "test-data",
+        "mcp"
+      ]
     }
   ]
 }
