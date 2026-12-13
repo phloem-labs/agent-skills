@@ -105,9 +105,9 @@ Guide: https://phloem.ai/docs/ai/mcp/
 
 ### phloem-charts-and-dashboards
 
-Make, fix or review saved charts and dashboards in the console, each verified before it is saved.
+Build, fix or review a dashboard of saved charts in the console, end to end: find the data, verify each chart, lay it out, then run its design check.
 
-Available from Phloem 0.1.155 for the `phloem chart` and `phloem dashboard` commands; the console and the MCP tools have it now.
+Available from Phloem 0.1.155 for the `phloem chart` and `phloem dashboard` commands and the `channels_list` and `dashboard_check` tools; the console and the other MCP tools have it now.
 
 **Use when:**
 

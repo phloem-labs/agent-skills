@@ -122,9 +122,10 @@ Generic shapes. Use the names the system declares.
 ## Design rules
 
 These hold for every dashboard, chart and notebook, whoever makes it. A rule
-the device can check is checked: a Trellis dashboard's check answers
-`T-DASH-UNIT`, `T-DASH-NAME`, `T-DASH-FIT`, `T-DASH-SERIES` and
-`T-DASH-DEAD` as warnings. Clear every one before you call the work done.
+that can be checked is checked, as warnings: a Trellis dashboard's check
+answers `T-DASH-UNIT`, `T-DASH-NAME`, `T-DASH-FIT`, `T-DASH-SERIES` and
+`T-DASH-DEAD`; a console dashboard's design check answers `unit`, `name`,
+`fit`, `series` and `limit`. Clear every one before you call the work done.
 
 1. **Every number carries its unit.** A value tile reads `4.2 bar`, never
    `4.2`. The unit comes from the channel's declaration; a count or a ratio is
@@ -134,7 +135,8 @@ the device can check is checked: a Trellis dashboard's check answers
    engineer calls the thing: "Shroud, top", "Hottest thermocouple", "Shaker
    control". Never `tc1_c`, `hottest_thermocouple`, `shaker_control` or a
    channel path. An untitled panel is titled by its channel's name, so give a
-   panel a title whenever that name is a code.
+   panel a title whenever that name is a code. Write every title and section
+   in sentence case ("Chamber vacuum", never "Chamber Vacuum").
 3. **Titles fit their panel at its smallest size.** A panel is drawn smaller
    when the window is small. Say it in two or three words ("Chamber",
    "Shroud, top") and let the section, the drawing or the system say the
@@ -150,7 +152,11 @@ the device can check is checked: a Trellis dashboard's check answers
    - a static fire or a hot fire: chamber pressure and thrust against time,
      every run aligned at ignition;
    - a long soak: a window as long as the soak, min and max per bucket, the
-     limit as a band.
+     limit as a band;
+   - the checks a run judged: a table of each value, its limit and its
+     verdict, the verdict in colour;
+   - one headline number: a stat with its unit and the limit it is read
+     against.
 5. **Small values keep their digits.** `3.2e-7 torr` (or `320 ntorr`), never
    `0.00 torr`. A log axis is labelled `1e-6`, never `0.000001`.
 6. **One spelling for a span of time:** `5m`, `1h 30m`, `4.2s`, `250ms`.
@@ -176,7 +182,9 @@ the device can check is checked: a Trellis dashboard's check answers
     on the part it reads.
 13. **Limits come from the declaration.** Draw an alert's limit, a tolerance
     band or a profile from what the system or the run declares, never a
-    number typed into a chart.
+    number typed into a chart. A headline number is read against its limit:
+    give a stat its limits, and colour a verdict column by what each verdict
+    means.
 14. **Colour means status.** Red only for what needs attention now. No
     coloured backgrounds, no colour that is only decoration.
 
