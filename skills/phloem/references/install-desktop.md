@@ -21,7 +21,7 @@ On Linux the `.deb` also puts `phloem` on the PATH. Two lines in apt's output
 are harmless: `Download is performed unsandboxed as root … Permission denied`,
 and `Skipping the installation of the AppArmor profile` on Ubuntu 22.04.
 
-Upgrading a Linux machine from 0.1.22 or earlier: those builds were called
+Upgrading a Linux computer from 0.1.22 or earlier: those builds were called
 `computer`. `apt install` removes it; with `dpkg -i`, run
 `sudo apt remove computer` first. Recordings in `~/.phloem` are kept.
 
@@ -39,7 +39,7 @@ To approve on a phone or another laptop: **Approving on another device?**,
 open the link there, approve, paste the code into **Paste the code**, press
 **Connect**.
 
-**Use this computer locally** records without the cloud. Sign in later from
+**Use this device locally** records without the cloud. Sign in later from
 **Settings**, **Cloud connection**, **Sign in to cloud**.
 
 ## Check it worked

@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve the Phloem agent skill.
+Thanks for helping improve Phloem's agent skills.
 
 ## Reporting a problem
 
@@ -9,7 +9,11 @@ what the agent was asked, what it did, and what the docs say it should do.
 
 ## Changing the skill
 
-1. Fork the repo and make your change in `skills/phloem/`.
+This repository is generated from Phloem's own source, where each skill
+changes together with the product and its docs. A pull request is welcome:
+a maintainer applies it there, and it arrives here with the next export.
+
+1. Fork the repo and make your change under `skills/`.
 2. Check every command against the docs at https://phloem.ai/docs.
 3. Install PyYAML and run the checks:
 
@@ -18,7 +22,7 @@ what the agent was asked, what it did, and what the docs say it should do.
    python3 scripts/check.py
    ```
 
-4. Try the skill in an agent: copy `skills/phloem/` into its skills folder,
+4. Try the skill in an agent: copy its folder under `skills/` into the agent's skills folder,
    for example `~/.claude/skills/phloem/`, and ask it a Phloem task.
 5. Open a pull request saying what changed and why.
 

@@ -3,12 +3,12 @@ name: phloem
 description: "Use for ANY task involving Phloem, the data platform for hardware test and engineering teams. Triggers: installing Phloem on a server, rig, lab computer or desktop (phloemd, Phloem Computer, enrolling a device); setting up or using a connector for an instrument (power supply, multimeter, scope, load, chamber), PLC or fieldbus (Modbus, OPC UA, EtherCAT, S7), DAQ (NI-DAQmx, LabJack), recording (TDMS, MCAP, ROS 2, CAN), engineering tool (MATLAB, Simulink, LabVIEW, Python, Ansys, SolidWorks, Onshape) or cloud source (S3, Postgres, Snowflake, GitHub, Jira); Phloem test runs, recorded data, devices, fleets, profiles, run fields, Trellis, Hamming, Trace; the phloem CLI; the Phloem MCP server (runs_list, reservoir_query, devices_list, search, call); connecting an AI tool to Phloem; and errors from any of these."
 metadata:
   author: phloem
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Phloem
 
-Phloem records test hardware and engineering tools on the machines they run
+Phloem records test hardware and engineering tools on the computers they run
 on, and keeps every run, channel and result in one workspace in the cloud.
 Teams reach it from Phloem Computer (the desktop app), the `phloem` CLI, the
 console in the browser, and AI tools through the Phloem MCP.
@@ -44,12 +44,26 @@ for them in chat or put them on a command line.
 
 Read the one that fits before you act:
 
-- **Installing Phloem on a machine** → [references/install.md](references/install.md)
+- **Installing Phloem on a device** → [references/install.md](references/install.md)
   MUST read when the user wants Phloem on a server, rig or desktop. It picks
   headless phloemd or Phloem Computer and links the steps for each.
 - **Connectors** → [references/connectors.md](references/connectors.md)
   MUST read when the user wants to set up or use an instrument, PLC, DAQ,
   recording, engineering tool or cloud source, or call one through the MCP.
+
+## Skills for one task
+
+Installed beside this one. Load the one that fits:
+
+| Task | Skill |
+|---|---|
+| Install, enrol, update or remove Phloem on a Linux server | `phloem-install-server` |
+| Connect Claude Code, Cursor, Codex or claude.ai to the Phloem MCP | `phloem-connect-claude` |
+| Answer questions about runs, devices and recorded data | `phloem-workspace-data` |
+| Make or fix a chart or dashboard in the console | `phloem-charts-and-dashboards` |
+| Write or fix an analysis notebook over many runs | `phloem-notebook` |
+| Design the screen a Trellis test is run from | `phloem-trellis-dashboard` |
+| Read or edit a SolidWorks model | `phloem-solidworks-model` |
 
 ## The Phloem MCP
 
@@ -77,9 +91,9 @@ Then use the tools:
 2. Still failing: run `phloem mcp setup <tool>` again.
 3. Access removed: the user restores it under **Profile › Editors** in their
    Phloem account.
-4. Offline, or nobody signed in: use the `phloem` CLI on this machine instead.
+4. Offline, or nobody signed in: use the `phloem` CLI on this device instead.
    `phloem runs`, `phloem reservoir` and `phloem connector` cover most of
-   what the tools do. `phloem doctor` checks the machine's setup.
+   what the tools do. `phloem doctor` checks the device's setup.
 
 ## Feedback
 
